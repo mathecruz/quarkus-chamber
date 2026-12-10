@@ -1,0 +1,5 @@
+name: quarkus-chamber
+title: Chamber
+version: dev
+nav:
+  - modules/ROOT/nav.adoc
